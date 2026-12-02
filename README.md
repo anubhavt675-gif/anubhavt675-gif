@@ -1,249 +1,345 @@
  
+<!-- ================= HERO SECTION ================= -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:2563EB&height=240&section=header&text=ANUBHAV%20THAKUR&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Founder%20%E2%80%A2%20Developer%20%E2%80%A2%20Innovator&descSize=17&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,50:172554,100:7C3AED&height=260&section=header&text=ANUBHAV%20THAKUR&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Founder%20%7C%20Developer%20%7C%20Innovator&descAlignY=58&descSize=19&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&pause=1500&color=38BDF8&center=true&vCenter=true&width=700&lines=Engineering+Ideas+Into+Reality.;Building+Technology+for+Bharat.;Exploring+the+Future+of+Artificial+Intelligence.;From+Zero+to+One." />
+<a href="https://github.com/anubhavt675-gif">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+Technology+That+Matters.;Artificial+Intelligence+%26+Machine+Learning;Founder+%7C+Product+Builder+%7C+Developer;Turning+Ideas+Into+Real-World+Products."/>
+</a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/BharatGram-Explore_Platform-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://bharatgram.live)
-[![GitHub](https://img.shields.io/badge/GitHub-Connect-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anubhavt675-gif)
-![Profile Views](https://komarev.com/ghpvc/?username=anubhavt675-gif&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS)
+**Building AI-driven products that connect people, solve real problems and create meaningful impact.**
+
+<br/>
+
+<a href="https://bharatgram.live">
+<img src="https://img.shields.io/badge/BharatGram-Founder-FF9933?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/anubhavt675-gif">
+<img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=anubhavt675-gif&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## 01 — The Builder
+<!-- ================= ABOUT ME ================= -->
 
-> Technology is not just about what we can build.
-> It is about what we can change.
+## ⚡ 01 — About Me
 
-I'm a Computer Science student specializing in Artificial
-Intelligence and Machine Learning, a product builder,
-and the founder of BharatGram.
+> Building technology with purpose, curiosity and a vision for the future.
 
-My interests lie at the intersection of technology,
-entrepreneurship, artificial intelligence, and
-human-centered innovation.
+I am a Computer Science student specializing in **Artificial Intelligence and Machine Learning**, a product developer, and the founder of **BharatGram**.
 
-I believe in identifying real-world problems,
-engineering practical solutions, and turning
-ambitious ideas into meaningful digital products.
+My focus is on developing scalable digital products, intelligent systems and technology-driven solutions for real-world challenges.
 
-| | |
-|---|---|
-| Education | B.Tech CSE — AI & ML |
-| Primary Focus | Product Engineering & Artificial Intelligence |
-| Entrepreneurship | Founder of BharatGram |
-| Interests | Startups, SaaS, Automation & System Design |
-| Mission | Building technology with real-world impact |
-| Philosophy | Think differently. Build intentionally. |
+```yaml
+name: Anubhav Thakur
+role: Founder & Developer
+education: B.Tech CSE (AI & ML)
+country: India
+
+interests:
+  - Artificial Intelligence
+  - Machine Learning
+  - Full Stack Development
+  - System Design
+  - Startup Development
+  - Intelligent Automation
+
+currently_building:
+  - BharatGram
+  - ShareBite
+  - Clario
+  - ANUBHAV AI
+  - Kirova.ai
+
+mission: Build technology that creates meaningful impact.
+```
 
 ---
 
-## 02 — The Innovation Lab
+<!-- ================= FEATURED PROJECTS ================= -->
+
+## 🚀 02 — Featured Projects
+
+<div align="center">
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### BHARATGRAM
+<h3>🟠 BharatGram</h3>
 
-`SOCIAL TECHNOLOGY`
+<img src="https://img.shields.io/badge/SOCIAL_MEDIA-FF9933?style=flat-square"/>
+<img src="https://img.shields.io/badge/FOUNDER-111827?style=flat-square"/>
 
-An Indian social networking platform designed
-to connect communities and create a meaningful
-digital ecosystem.
+India's own social media platform, designed to connect communities through digital experiences.
 
-**Focus:** Social networking, real-time communication
-and community engagement.
+**Core Features**
+- Social networking
+- Reels and stories
+- Real-time messaging
+- Voice and video calling
 
-[Explore BharatGram](https://bharatgram.live)
+<img src="https://skillicons.dev/icons?i=react,supabase,postgres,js"/>
+
+<br/><br/>
+
+<a href="https://bharatgram.live">
+<img src="https://img.shields.io/badge/Explore_Platform-FF9933?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </td>
+
 <td width="50%" valign="top">
 
-### SHAREBITE
+<h3>🟢 ShareBite</h3>
 
-`SOCIAL IMPACT`
+<img src="https://img.shields.io/badge/SOCIAL_IMPACT-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/FOOD_TECH-111827?style=flat-square"/>
 
-A food redistribution platform connecting
-food donors, NGOs and delivery partners.
+A food surplus donation platform connecting donors, NGOs and delivery volunteers.
 
-**Focus:** Real-time logistics, food sustainability
-and community welfare.
+**Core Features**
+- Food donation management
+- Real-time location tracking
+- NGO and rider dashboards
+- Integrated communication
+
+<img src="https://skillicons.dev/icons?i=react,supabase,postgres,js"/>
+
+<br/><br/>
+
+<a href="https://github.com/anubhavt675-gif?tab=repositories&q=sharebite">
+<img src="https://img.shields.io/badge/Explore_Project-16A34A?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### CLARIO
+<h3>🔵 Clario</h3>
 
-`HEALTHCARE TECHNOLOGY`
+<img src="https://img.shields.io/badge/HEALTH_TECH-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_POWERED-111827?style=flat-square"/>
 
-An AI-assisted communication platform designed
-to simplify interactions between patients
-and healthcare professionals.
+An AI-assisted healthcare communication platform connecting patients and doctors.
 
-**Focus:** AI-assisted documentation and
-digital healthcare workflows.
+**Core Features**
+- AI-assisted symptom summaries
+- Patient and doctor dashboards
+- Secure communication
+- Digital prescription management
+
+<img src="https://skillicons.dev/icons?i=react,supabase,python"/>
+
+<br/><br/>
+
+<a href="https://github.com/anubhavt675-gif?tab=repositories&q=clario">
+<img src="https://img.shields.io/badge/Explore_Project-0284C7?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
+
 <td width="50%" valign="top">
 
-### PROJECT ANUBHAV
+<h3>🧠 ANUBHAV AI</h3>
 
-`ARTIFICIAL INTELLIGENCE`
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/RESEARCH-111827?style=flat-square"/>
 
-An experimental cognitive architecture exploring
-intelligent memory, reasoning, perception
-and conversational systems.
+An experimental artificial mind architecture exploring memory, reasoning and cognitive systems.
 
-**Focus:** Artificial intelligence research
-and cognitive computing.
+**Core Features**
+- Cognitive architecture
+- Long-term memory
+- Contextual conversations
+- Modular intelligence systems
+
+<img src="https://skillicons.dev/icons?i=python,postgres,supabase"/>
+
+<br/><br/>
+
+<a href="https://github.com/anubhavt675-gif?tab=repositories&q=anubhav">
+<img src="https://img.shields.io/badge/Explore_Project-7C3AED?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+<h3>🟣 Kirova.ai</h3>
+
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-C026D3?style=flat-square"/>
+<img src="https://img.shields.io/badge/PROJECT-111827?style=flat-square"/>
+
+An initiative exploring AI-powered digital products.
+
+<br/>
+
+<a href="https://github.com/anubhavt675-gif?tab=repositories&q=kirova">
+<img src="https://img.shields.io/badge/Explore_Project-C026D3?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 </tr>
 </table>
 
+</div>
+
 ---
 
-## 03 — Engineering Stack
+<!-- ================= TECH STACK ================= -->
+
+## 💻 03 — Technology Arsenal
 
 <div align="center">
 
-### Languages
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,swift,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js,c,html,css&theme=dark"/>
 
-### Application Engineering
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,vite,tailwind&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,bootstrap&theme=dark"/>
 
-### Database & Infrastructure
+### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,mongodb,supabase&theme=dark"/>
 
 ### Artificial Intelligence & Data Science
 
-<img src="https://skillicons.dev/icons?i=py,sklearn,anaconda&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark"/>
 
 <br/>
 
-![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=38BDF8)
-![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=38BDF8)
-![Jupyter](https://img.shields.io/badge/Jupyter-0F172A?style=flat-square&logo=jupyter&logoColor=38BDF8)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0F172A?style=flat-square&logoColor=38BDF8)
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine_Learning-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Science-0284C7?style=for-the-badge"/>
 
-### Design & Development Tools
+### Development & Deployment
 
-<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,vercel,netlify&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,postman&theme=dark"/>
 
 </div>
 
 ---
 
-## 04 — 2026 Contribution Report
+<!-- ================= GITHUB STATISTICS ================= -->
+
+## 📊 04 — GitHub Analytics
 
 <div align="center">
 
-### A Year of Building, Learning & Shipping
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anubhavt675-gif&show_icons=true&theme=transparent&hide_border=false&border_color=263449&title_color=38BDF8&icon_color=A855F7&text_color=C9D1D9&bg_color=0D1117&rank_icon=github"/>
 
-![2026 Contributions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fanubhavt675-gif%3Fy%3D2026&query=%24%5B%27total%27%5D%5B%272026%27%5D&label=2026%20CONTRIBUTIONS&color=2563EB&style=for-the-badge&logo=github)
+<img width="49%" src="https://streak-stats.demolab.com?user=anubhavt675-gif&theme=dark&background=0D1117&border=263449&ring=A855F7&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9"/>
 
-<br/>
+<br/><br/>
 
-<img width="75%" src="https://github-readme-stats.vercel.app/api?username=anubhavt675-gif&commits_year=2026&show_icons=true&hide=stars,prs,issues,contribs&hide_rank=true&custom_title=2026%20Commit%20Report&bg_color=020617&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8&hide_border=true" />
-
-<br/>
-
-[![Annual Activity](https://img.shields.io/badge/VIEW_FULL_2026_ACTIVITY-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anubhavt675-gif?tab=overview&from=2026-01-01&to=2026-12-31)
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anubhavt675-gif&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=263449&langs_count=8"/>
 
 </div>
 
 ---
 
-## 05 — Development Analytics
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+## 📈 05 — Contribution Activity
 
 <div align="center">
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=anubhavt675-gif&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anubhavt675-gif&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&area_color=2563EB&hide_border=false&border_color=263449&custom_title=Development%20Activity"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anubhavt675-gif&layout=compact&langs_count=8&bg_color=020617&title_color=38BDF8&text_color=CBD5E1&hide_border=true" />
+<br/>
 
-### Recent Contribution Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anubhavt675-gif&bg_color=020617&color=38BDF8&line=2563EB&point=FFFFFF&area=true&area_color=2563EB&hide_border=true&custom_title=Recent%20Development%20Activity" />
+<a href="https://github.com/anubhavt675-gif?tab=overview&from=2026-01-01&to=2026-12-31">
+<img src="https://img.shields.io/badge/View_2026_Contributions-2026-2563EB?style=for-the-badge&logo=github"/>
+</a>
 
 </div>
 
 ---
 
-## 06 — Current Research & Exploration
+<!-- ================= TROPHIES ================= -->
 
-- Artificial intelligence and cognitive architectures
-- Intelligent automation systems
-- Scalable backend engineering
-- Real-time distributed applications
-- Machine learning and data-driven products
-- Startup ecosystems and SaaS business models
-- Technology for social and economic development
-
----
-
-## 07 — The Road Ahead
-
-- [x] Establish a product-building foundation
-- [x] Start BharatGram
-- [x] Explore technology-driven social impact
-- [x] Begin developing experimental AI systems
-- [ ] Scale products to real-world users
-- [ ] Contribute to meaningful open-source projects
-- [ ] Build sustainable technology businesses
-- [ ] Create globally relevant products from India
-
----
-
-## 08 — Open to Collaboration
-
-I'm interested in collaborating on:
-
-- Early-stage technology startups
-- Artificial intelligence research projects
-- Innovative SaaS products
-- Open-source initiatives
-- Social impact technology
-- Research and product development
-
-**Good ideas deserve great execution.**
-
----
+## 🏆 06 — GitHub Milestones
 
 <div align="center">
 
-### THE LONG-TERM VISION
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=anubhavt675-gif&theme=algolia&no-frame=true&no-bg=true&column=6&margin-w=10&margin-h=10"/>
 
-*Build systems that solve problems.*
+</div>
 
-*Create products that deliver value.*
+---
 
-*Develop technology that makes a difference.*
+<!-- ================= CURRENT FOCUS ================= -->
 
-<br/>
+## 🎯 07 — Current Focus
 
-**ENGINEERING THE FUTURE, ONE IDEA AT A TIME.**
+| Domain | Focus |
+| :--- | :--- |
+| 🧠 Artificial Intelligence | Cognitive systems and intelligent applications |
+| 🌐 Full Stack Development | Scalable and real-time digital products |
+| 🚀 Entrepreneurship | Building and growing technology startups |
+| 📊 Machine Learning | Data-driven intelligent solutions |
+| 🇮🇳 Social Impact | Technology for real-world Indian challenges |
+| ⚙️ System Design | Modular and maintainable architectures |
 
-<br/>
+---
 
-`IMAGINE → ENGINEER → EXECUTE → EVOLVE`
+<!-- ================= DEVELOPER PHILOSOPHY ================= -->
 
-<br/>
+## 🔮 08 — Developer Philosophy
 
-**Building from India. Thinking beyond borders.**
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:2563EB&height=130&section=footer"/>
+### Think. Design. Build. Improve.
+
+**Technology is not only about writing code.**
+
+**It is about transforming ideas into solutions that matter.**
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🤝 09 — Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/anubhavt675-gif">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://bharatgram.live">
+<img src="https://img.shields.io/badge/BharatGram-FF9933?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Open to collaboration, innovative ideas and meaningful technology projects.**
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,50:172554,100:7C3AED&height=120&section=footer"/>
+
+<sub>Designed with purpose • Built with curiosity • Made in India 🇮🇳</sub>
 
 </div>
